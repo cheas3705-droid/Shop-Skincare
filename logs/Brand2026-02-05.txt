@@ -1,0 +1,8 @@
+[05/02/2026 22:38:54] Truncated incorrect DOUBLE value: '2025-12-23'
+[05/02/2026 22:44:00] Truncated incorrect DOUBLE value: '2025-12-23'
+[05/02/2026 22:44:52] Incorrect date value: '' for column 'Date' at row 1
+[05/02/2026 22:47:11] Truncated incorrect DOUBLE value: '2025-12-23'
+[05/02/2026 22:47:27] Incorrect date value: '' for column 'Date' at row 1
+[05/02/2026 23:01:08] Truncated incorrect DOUBLE value: '2026-01-20'
+[05/02/2026 23:01:48] Truncated incorrect DOUBLE value: '2025-12-23'
+[05/02/2026 23:08:51] Unknown column 'CategoryI' in 'field list'

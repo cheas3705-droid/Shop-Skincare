@@ -1,0 +1,55 @@
+[08/02/2026 14:23:37] Unknown column 'p.CreatedBy' in 'on clause'
+[08/02/2026 14:25:47] Unknown column 'p.CreatedBy' in 'on clause'
+[08/02/2026 14:26:02] Unknown column 'p.CreatedBy' in 'on clause'
+[08/02/2026 16:13:36] You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '.ExpireDate,
+        p.Photo,
+
+        p.CategoryId,
+        c.CategoryName,
+
+  ' at line 8
+[08/02/2026 16:13:39] You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '.ExpireDate,
+        p.Photo,
+
+        p.CategoryId,
+        c.CategoryName,
+
+  ' at line 8
+[08/02/2026 16:18:26] You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '.ExpireDate,
+        p.Photo,
+
+        p.CategoryId,
+        c.CategoryName,
+
+  ' at line 8
+[08/02/2026 16:20:42] You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '.ExpireDate,
+        p.Photo,
+
+        p.CategoryId,
+        c.CategoryName,
+
+  ' at line 8
+[08/02/2026 16:25:42] You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '.ExpireDate,
+        p.Photo,
+
+        p.CategoryId,
+        c.CategoryName,
+
+  ' at line 8
+[08/02/2026 16:27:29] You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '.ExpireDate,
+        p.Photo,
+
+        p.CategoryId,
+        c.CategoryName,
+
+  ' at line 8
+[08/02/2026 16:27:42] You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '.ExpireDate,
+        p.Photo,
+
+        p.CategoryId,
+        c.CategoryName,
+
+  ' at line 8
+[08/02/2026 20:48:28] Assignment to constant variable.
+[08/02/2026 20:48:35] Assignment to constant variable.
+[08/02/2026 20:49:04] Assignment to constant variable.

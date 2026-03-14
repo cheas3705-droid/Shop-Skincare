@@ -1,0 +1,8 @@
+[19/02/2026 02:26:09] Cannot delete or update a parent row: a foreign key constraint fails (`skincare_shop`.`tbldiscount`, CONSTRAINT `fk_discount_product` FOREIGN KEY (`ProductId`) REFERENCES `tblproduct` (`ProductId`))
+[19/02/2026 02:26:21] Cannot delete or update a parent row: a foreign key constraint fails (`skincare_shop`.`tbldiscount`, CONSTRAINT `fk_discount_product` FOREIGN KEY (`ProductId`) REFERENCES `tblproduct` (`ProductId`))
+[19/02/2026 16:26:16] Cannot delete or update a parent row: a foreign key constraint fails (`skincare_shop`.`tbldiscount`, CONSTRAINT `fk_discount_product` FOREIGN KEY (`ProductId`) REFERENCES `tblproduct` (`ProductId`))
+[19/02/2026 16:26:37] Duplicate entry '000002' for key 'tblproduct.Barcode'
+[19/02/2026 16:26:51] Duplicate entry '000003' for key 'tblproduct.Barcode'
+[19/02/2026 16:26:56] Duplicate entry '000004' for key 'tblproduct.Barcode'
+[19/02/2026 21:55:44] Cannot delete or update a parent row: a foreign key constraint fails (`skincare_shop`.`tbldiscount`, CONSTRAINT `fk_discount_product` FOREIGN KEY (`ProductId`) REFERENCES `tblproduct` (`ProductId`))
+[19/02/2026 21:57:54] Cannot delete or update a parent row: a foreign key constraint fails (`skincare_shop`.`tbldiscount`, CONSTRAINT `fk_discount_product` FOREIGN KEY (`ProductId`) REFERENCES `tblproduct` (`ProductId`))

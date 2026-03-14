@@ -1,0 +1,6 @@
+[03/02/2026 01:44:06] Data truncated for column 'PriceType' at row 1
+[03/02/2026 01:45:51] Data truncated for column 'PriceType' at row 1
+[03/02/2026 01:46:31] Data truncated for column 'PriceType' at row 1
+[03/02/2026 01:46:47] Data truncated for column 'PriceType' at row 1
+[03/02/2026 01:47:19] Data truncated for column 'PriceType' at row 1
+[03/02/2026 01:54:13] Data truncated for column 'PriceType' at row 1

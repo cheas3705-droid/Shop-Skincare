@@ -1,0 +1,2 @@
+[19/02/2026 02:26:41] Cannot delete or update a parent row: a foreign key constraint fails (`skincare_shop`.`tblinvoice`, CONSTRAINT `fk_tblInvoice_CustomerId_tblCustomer` FOREIGN KEY (`CustomerId`) REFERENCES `tblcustomer` (`CustomerId`))
+[19/02/2026 22:28:09] Cannot delete or update a parent row: a foreign key constraint fails (`skincare_shop`.`tblinvoice`, CONSTRAINT `fk_tblInvoice_CustomerId_tblCustomer` FOREIGN KEY (`CustomerId`) REFERENCES `tblcustomer` (`CustomerId`))
